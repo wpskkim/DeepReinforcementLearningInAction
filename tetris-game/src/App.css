@@ -1,0 +1,37 @@
+.App {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.tetris-wrapper {
+  outline: none;
+}
+
+.tetris-wrapper:focus {
+  outline: none;
+}
+
+.cell {
+  width: auto;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid black;
+}
+
+.stage {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+.display {
+  user-select: none;
+}
+
+.start-button:hover {
+  background: #555;
+  transition: all 0.3s ease;
+}
+
+.start-button:active {
+  transform: scale(0.95);
+}
